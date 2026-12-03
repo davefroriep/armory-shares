@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "slug": "lower-2-finish-2026-12-02",
+  "sessionId": "mx6n8ff9rdy0h",
+  "title": "Lower 2 (Finish)",
+  "dateLabel": "Wed, Dec 2, 2026",
+  "summaryMeta": "6 sets \u00b7 12,072 lb",
+  "includeAudio": false,
+  "clipCount": 2,
+  "skippedCount": 0,
+  "totalBytes": 5494296,
+  "totalMb": 5.24,
+  "totalDurSec": 74,
+  "createdAtMs": 1796264094244,
+  "expiresAtMs": 1796868894244,
+  "retentionDays": 7,
+  "shareUrl": "/shares/lower-2-finish-2026-12-02/",
+  "publicUrl": "https://davefroriep.github.io/armory-shares/lower-2-finish-2026-12-02/",
+  "items": [
+    {
+      "num": "01",
+      "exName": "Standing Calf Raise",
+      "subLabel": "Set 1 / 3 \u00b7 Top Set",
+      "loadLabel": "140 lb \u00d7 12",
+      "rpe": "",
+      "prLabel": "",
+      "srcRel": "clips/01_Standing_Calf_Raise_163455_40904d.mp4",
+      "posterRel": "posters/01_Standing_Calf_Raise_163455_40904d.jpg",
+      "durSec": 33,
+      "bytes": 2628788,
+      "mb": 2.51
+    },
+    {
+      "num": "02",
+      "exName": "Leg machine sit up",
+      "subLabel": "Set 1 / 3 \u00b7 Top Set",
+      "loadLabel": "BW \u00d7 12",
+      "rpe": "",
+      "prLabel": "",
+      "srcRel": "clips/02_Leg_machine_sit_up_163857_4b40d8.mp4",
+      "posterRel": "posters/02_Leg_machine_sit_up_163857_4b40d8.jpg",
+      "durSec": 41,
+      "bytes": 2865508,
+      "mb": 2.73
+    }
+  ]
+}
